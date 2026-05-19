@@ -1,341 +1,210 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Website 2</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"  crossorigin="anonymous">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Buildora is a modern construction and architecture landing page showcasing services, projects, and team members.">
+  <title>Buildora | Construction & Architecture</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
-    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
-        <div class="container">
-            <a class="navbar-brand" href="#"><span class="text-warning">Logo</span>Name</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link" href="#home">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#about">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#services">services</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#portfolio">Portfolio</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#team">Team</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#contact">Contact</a>
-                    </li>
-                </ul>
-            </div>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-body-tertiary fixed-top shadow-sm" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand" href="#home"><span class="text-warning">Build</span>ora</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#team">Team</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
         </div>
+      </div>
     </nav>
+  </header>
 
-    <div id="carouselExampleCaptions" class="carousel slide">
+  <main>
+    <section id="home" aria-label="Hero carousel">
+      <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
         <div class="carousel-indicators">
-            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
-            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
         </div>
         <div class="carousel-inner">
-            <div class="carousel-item active">
-                <img src="/images/home-1.jpg" class="d-block w-100" alt="...">
-                <div class="carousel-caption">
-                    <h5>Houses Made For you</h5>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut quibusdam, temporibus suscipit vel reiciendis atque.</p>
-                    <a href="#" class="btn btn-warning mt3">Learn More</a>
-                </div>
+          <div class="carousel-item active">
+            <img src="images/home-1.jpg" class="d-block w-100" alt="Contemporary house exterior at sunset">
+            <div class="carousel-caption">
+              <h1>Homes built around your vision</h1>
+              <p>From planning to handover, we craft modern, durable, and efficient spaces for families and businesses.</p>
+              <a href="#contact" class="btn btn-warning">Start Your Project</a>
             </div>
-            <div class="carousel-item">
-                <img src="images/home-2.jpg" class="d-block w-100" alt="...">
-                <div class="carousel-caption">
-                    <h5>Constructions</h5>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut quibusdam, temporibus suscipit vel reiciendis atque.</p>
-                    <a href="#" class="btn btn-warning mt3">Learn More</a>
-                </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/home-2.jpg" class="d-block w-100" alt="Skilled engineers inspecting a building site">
+            <div class="carousel-caption">
+              <h1>Construction expertise you can trust</h1>
+              <p>Our team uses proven methods and transparent communication to deliver on time and on budget.</p>
+              <a href="#services" class="btn btn-warning">Explore Services</a>
             </div>
-            <div class="carousel-item">
-                <img src="/images/home-3.jpg" class="d-block w-100" alt="...">
-                <div class="carousel-caption">
-                    <h5>Always Dedicated</h>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut quibusdam, temporibus suscipit vel reiciendis atque.</p>
-                        <a href="#" class="btn btn-warning mt3">Learn More</a>
-                </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/home-3.jpg" class="d-block w-100" alt="Architectural model and blueprints on a desk">
+            <div class="carousel-caption">
+              <h1>Dedicated from concept to completion</h1>
+              <p>We blend architecture, engineering, and craftsmanship to create spaces that stand out and last.</p>
+              <a href="#portfolio" class="btn btn-warning">View Portfolio</a>
             </div>
-            </div>
-                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
-                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                    <span class="visually-hidden">Previous</span>
-                </button>
-                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
-                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                    <span class="visually-hidden">Next</span>
-                </button>
-    </div>
-
-    <!-- About -->
-
-    <section id="baout" class="about-padding">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-4 col-md-12 col-12">
-                    <div class="about-img">
-                        <img src="/images/about.jpg" alt="" class="img-fluid">
-                    </div>
-                </div>
-                <div class="col-lg-8 col-md-12 ps-lg-5 mt-md-5">
-                    <div class="about-text">
-                        <h2>We Provide Best Quality <br>Services</h2>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam molestias magnam nulla aut esse adipisci sit, inventore debitis hic asperiores qui consequuntur voluptas dolorum repellat dignissimos corrupti sunt? Illo, iure.</p>
-                        <a href="#" class="btn btn-warning">Learn More</a>              
-                    </div>
-                </div>
-            </div>
+          </div>
         </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
     </section>
 
-<!-- Services -->
+    <section id="about" class="about section-padding">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-5">
+            <img src="images/about.jpg" alt="Architect and client discussing project details" class="img-fluid rounded-3 shadow">
+          </div>
+          <div class="col-lg-7">
+            <h2>We deliver quality craftsmanship with measurable results</h2>
+            <p>Buildora is a full-service design and construction partner focused on safe execution, premium materials, and long-term value. We collaborate closely with every client to ensure each detail aligns with your goals.</p>
+            <a href="#contact" class="btn btn-warning">Talk to Our Team</a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<setion id="services" class="services section-padding">
+    <section id="services" class="services section-padding bg-light">
+      <div class="container">
+        <div class="section-header text-center pb-4">
+          <h2>Our Services</h2>
+          <p>Everything you need to plan, build, and maintain exceptional spaces.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="card text-white text-center bg-dark h-100">
+              <div class="card-body p-4">
+                <i class="bi bi-building-check"></i>
+                <h3 class="card-title h4 mt-3">Quality Construction</h3>
+                <p class="lead">High standards, strict quality control, and detail-focused execution across residential and commercial builds.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card text-white text-center bg-dark h-100">
+              <div class="card-body p-4">
+                <i class="bi bi-recycle"></i>
+                <h3 class="card-title h4 mt-3">Sustainable Design</h3>
+                <p class="lead">Energy-efficient planning and eco-conscious materials that reduce environmental impact and operating costs.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 mx-md-auto">
+            <article class="card text-white text-center bg-dark h-100">
+              <div class="card-body p-4">
+                <i class="bi bi-shield-check"></i>
+                <h3 class="card-title h4 mt-3">Project Integrity</h3>
+                <p class="lead">Reliable timelines, transparent updates, and dedicated project leadership from kickoff to final inspection.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="portfolio section-padding">
+      <div class="container">
+        <div class="section-header text-center pb-4">
+          <h2>Recent Projects</h2>
+          <p>A snapshot of spaces we have designed and delivered for our clients.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="card text-center h-100">
+              <div class="card-body">
+                <div class="img-area mb-3"><img src="images/portfolio1.jpg" alt="Modern urban residential complex" class="img-fluid rounded"></div>
+                <h3 class="card-title h5">Urban Residential Complex</h3>
+                <p class="lead">Multi-unit housing with functional design, daylight optimization, and durable material systems.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card text-center h-100">
+              <div class="card-body">
+                <div class="img-area mb-3"><img src="images/portfolio2.jpg" alt="Corporate office headquarters" class="img-fluid rounded"></div>
+                <h3 class="card-title h5">Corporate Headquarters</h3>
+                <p class="lead">Flexible office spaces with efficient layouts and contemporary interior finishes.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 mx-md-auto">
+            <article class="card text-center h-100">
+              <div class="card-body">
+                <div class="img-area mb-3"><img src="images/portfolio3.jpg" alt="Luxury hillside villa" class="img-fluid rounded"></div>
+                <h3 class="card-title h5">Luxury Hillside Villa</h3>
+                <p class="lead">Premium residential architecture blending panoramic views with timeless structural design.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="team" class="team section-padding bg-light">
+      <div class="container">
+        <div class="section-header text-center pb-4">
+          <h2>Meet Our Team</h2>
+          <p>Experienced professionals committed to delivering excellent work, every single time.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3"><div class="card text-center h-100"><div class="card-body"><img src="images/team-1.jpg" alt="Portrait of Jack Wilson" class="img-fluid rounded-circle team-photo"><h3 class="card-title py-2 h5">Jack Wilson</h3><p class="card-text">Lead Architect with 10+ years delivering award-winning designs.</p></div></div></div>
+          <div class="col-sm-6 col-lg-3"><div class="card text-center h-100"><div class="card-body"><img src="images/team-2.jpg" alt="Portrait of Mia Chen" class="img-fluid rounded-circle team-photo"><h3 class="card-title py-2 h5">Mia Chen</h3><p class="card-text">Project Manager focused on quality, scope, and schedule control.</p></div></div></div>
+          <div class="col-sm-6 col-lg-3"><div class="card text-center h-100"><div class="card-body"><img src="images/team-3.jpg" alt="Portrait of Daniel Brooks" class="img-fluid rounded-circle team-photo"><h3 class="card-title py-2 h5">Daniel Brooks</h3><p class="card-text">Structural Engineer ensuring safety and long-term resilience.</p></div></div></div>
+          <div class="col-sm-6 col-lg-3"><div class="card text-center h-100"><div class="card-body"><img src="images/team-4.jpg" alt="Portrait of Sofia Patel" class="img-fluid rounded-circle team-photo"><h3 class="card-title py-2 h5">Sofia Patel</h3><p class="card-text">Client Success Lead dedicated to smooth delivery experiences.</p></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-padding contact">
+      <div class="container">
+        <div class="section-header text-center pb-4">
+          <h2>Start Your Project</h2>
+          <p>Tell us what you are building, and we will get back to you within one business day.</p>
+        </div>
+        <form class="row g-3 mx-auto contact-form" aria-label="Contact form">
+          <div class="col-md-6"><input type="text" class="form-control" placeholder="Your Name" aria-label="Your Name"></div>
+          <div class="col-md-6"><input type="email" class="form-control" placeholder="Email Address" aria-label="Email Address"></div>
+          <div class="col-12"><textarea class="form-control" rows="5" placeholder="Project details" aria-label="Project details"></textarea></div>
+          <div class="col-12 text-center"><button type="submit" class="btn btn-warning px-4">Send Message</button></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4 text-center text-white bg-dark">
     <div class="container">
-        <div class="row">
-            <div class="col-md-12">
-                <div class="section-header text-center pb-5">
-                    <h2>Our Services</h2>
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Illum repudiandae quibusdam sit corrupti quaerat officiis ducimus, suscipit vitae asperiores illo vel iste esse aspernatur molestiae voluptatibus est doloribus assumenda eos!</p>
-                </div>
-            </div>
-        </div>
-        <div class="row">
-            <div class="col-12 col-md-12 col-lg-4">
-                <div class="card text-white text-center bg-dark pb-2">
-                    <div class="card-body">
-                        <i class="bi bi-subtract"></i>
-                        <h3 class="card-title">Best Quality</h3>
-                        <p class="lead">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Qui adipisci doloribus impedit velit consequatur iusto quas placeat quo illo ut magni dignissimos atque numquam voluptatibus explicabo temporibus illum, commodi repellat.</p>
-                        <button class="btn btn-warning text-dark">Read More</button>
-                    </div>
-                </div>
-            </div>            <div class="col-12 col-md-12 col-lg-4">
-                <div class="card text-white text-center bg-dark pb-2">
-                    <div class="card-body">
-                        <i class="bi bi-slack"></i>
-                        <h3 class="card-title">Sustaintability</h3>
-                        <p class="lead">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Qui adipisci doloribus impedit velit consequatur iusto quas placeat quo illo ut magni dignissimos atque numquam voluptatibus explicabo temporibus illum, commodi repellat.</p>
-                        <button class="btn btn-warning text-dark">Read More</button>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 col-md-12 col-lg-4">
-                <div class="card text-white text-center bg-dark pb-2">
-                    <div class="card-body">
-                        <i class="bi bi-playstation"></i>
-                        <h3 class="card-title">Integrity</h3>
-                        <p class="lead">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Qui adipisci doloribus impedit velit consequatur iusto quas placeat quo illo ut magni dignissimos atque numquam voluptatibus explicabo temporibus illum, commodi repellat.</p>
-                        <button class="btn btn-warning text-dark">Read More</button>
-                    </div>
-                </div>
-            </div>
-        </div>
+      <p class="mb-1">© 2026 Buildora. All rights reserved.</p>
+      <small>Designed for clarity, performance, and responsiveness.</small>
     </div>
-</setion>
+  </footer>
 
-<!-- Portfolio -->
-
-<section id="portfolio" class="portfolio section-padding">
-    <div class="container">
-        <div class="row">
-            <div class="col-md-12">
-                <div class="section-header text-center pb-5">
-                    <h2>Our Projects</h2>
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Illum repudiandae quibusdam sit corrupti quaerat officiis ducimus, suscipit vitae asperiores illo vel iste esse aspernatur molestiae voluptatibus est doloribus assumenda eos!</p>
-                </div>
-            </div> 
-        </div>
-        <div class="row">
-            <div class="col-12 col-md-12 col-lg-4">
-                <div class="card text-center bg white pb-2">
-                    <div class="card-body text dark">
-                        <div class="img-area mb-4">
-                            <img src="/images/portfolio1.jpg" alt="" class="img-fluid">
-                        </div>
-                        <h3 class="card-title">Building Make</h3>
-                        <p class="lead">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam molestias magnam nulla aut esse adipisci sit, inventore debitis hic asperiores qui consequuntur voluptas dolorum repellat dignissimos corrupti sunt? Illo, iure.</p>
-                        </p>
-                        <button class="btn btn-warning text-dark">Learn More</button>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 col-md-12 col-lg-4">
-                <div class="card text-center bg white pb-2">
-                    <div class="card-body text dark">
-                        <div class="img-area mb-4">
-                            <img src="/images/portfolio2.jpg" alt="" class="img-fluid">
-                        </div>
-                        <h3 class="card-title">Building Make</h3>
-                        <p class="lead">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam molestias magnam nulla aut esse adipisci sit, inventore debitis hic asperiores qui consequuntur voluptas dolorum repellat dignissimos corrupti sunt? Illo, iure.</p>
-                        </p>
-                        <button class="btn btn-warning text-dark">Learn More</button>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 col-md-12 col-lg-4">
-                <div class="card text-center bg white pb-2">
-                    <div class="card-body text dark">
-                        <div class="img-area mb-4">
-                            <img src="/images/portfolio3.jpg" alt="" class="img-fluid">
-                        </div>
-                        <h3 class="card-title">Building Make</h3>
-                        <p class="lead">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam molestias magnam nulla aut esse adipisci sit, inventore debitis hic asperiores qui consequuntur voluptas dolorum repellat dignissimos corrupti sunt? Illo, iure.</p>
-                        </p>
-                        <button class="btn btn-warning text-dark">Learn More</button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Team -->
-
-<section id="team" class="team section-padding">
-    <div class="container">
-        <div class="row">
-            <div class="col-md-12">
-                <div class="section-header text-center pb-5">
-                    <h2>Our Projects</h2>
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Illum repudiandae quibusdam sit corrupti quaerat officiis ducimus, suscipit vitae asperiores illo vel iste esse aspernatur molestiae voluptatibus est doloribus assumenda eos!</p>
-                </div>
-            </div> 
-        </div>
-        <div class="row">
-            <div class="col-12 col-md-6 col-lg-3">
-                <div class="card text-center">
-                    <div class="card-body">
-                        <img src="images/team-1.jpg" alt="" class="img-fluid rounded-circle">
-                        <h3 class="card-title py-2">Jack Wilson</h3>
-                        <p class="card-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsum accusamus molestiae veritatis, earum nihil obcaecati, sed quo ex perferendis, voluptates porro velit omnis ad quasi sequi blanditiis necessitatibus et tempore.</p>
-                        <p class="socials">
-                            <a href=""><i class="bi bi-facebook text-dark mx-1"></i></a>
-                            <a href=""><i class="bi bi-twitter text-dark mx-1"></i></a>
-                            <a href=""><i class="bi bi-instagram text-dark mx-1"></i></a>
-                            <a href=""><i class="bi bi-linkedin text-dark mx-1"></i></a>
-                        </p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 col-md-6 col-lg-3">
-                <div class="card text-center">
-                    <div class="card-body">
-                        <img src="images/team-2.jpg" alt="" class="img-fluid rounded-circle">
-                        <h3 class="card-title py-2">Jack Wilson</h3>
-                        <p class="card-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsum accusamus molestiae veritatis, earum nihil obcaecati, sed quo ex perferendis, voluptates porro velit omnis ad quasi sequi blanditiis necessitatibus et tempore.</p>
-                        <p class="socials">
-                            <a href=""><i class="bi bi-facebook text-dark mx-1"></i></a>
-                            <a href=""><i class="bi bi-twitter text-dark mx-1"></i></a>
-                            <a href=""><i class="bi bi-instagram text-dark mx-1"></i></a>
-                            <a href=""><i class="bi bi-linkedin text-dark mx-1"></i></a>
-                        </p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 col-md-6 col-lg-3">
-                <div class="card text-center">
-                    <div class="card-body">
-                        <img src="images/team-3.jpg" alt="" class="img-fluid rounded-circle">
-                        <h3 class="card-title py-2">Jack Wilson</h3>
-                        <p class="card-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsum accusamus molestiae veritatis, earum nihil obcaecati, sed quo ex perferendis, voluptates porro velit omnis ad quasi sequi blanditiis necessitatibus et tempore.</p>
-                        <p class="socials">
-                            <a href=""><i class="bi bi-facebook text-dark mx-1"></i></a>
-                            <a href=""><i class="bi bi-twitter text-dark mx-1"></i></a>
-                            <a href=""><i class="bi bi-instagram text-dark mx-1"></i></a>
-                            <a href=""><i class="bi bi-linkedin text-dark mx-1"></i></a>
-                        </p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 col-md-6 col-lg-3">
-                <div class="card text-center">
-                    <div class="card-body">
-                        <img src="images/team-4.jpg" alt="" class="img-fluid rounded-circle">
-                        <h3 class="card-title py-2">Jack Wilson</h3>
-                        <p class="card-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsum accusamus molestiae veritatis, earum nihil obcaecati, sed quo ex perferendis, voluptates porro velit omnis ad quasi sequi blanditiis necessitatibus et tempore.</p>
-                        <p class="socials">
-                            <a href=""><i class="bi bi-facebook text-dark mx-1"></i></a>
-                            <a href=""><i class="bi bi-twitter text-dark mx-1"></i></a>
-                            <a href=""><i class="bi bi-instagram text-dark mx-1"></i></a>
-                            <a href=""><i class="bi bi-linkedin text-dark mx-1"></i></a>
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!--Contact-->
-
-<section id="contact" class="contact section-padding">
-    <div class="container">
-        <div class="row">
-            <div class="col-md-12">
-                <div class="section-header text-center pb-5">
-                    <h2>Contact Us</h2>
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Illum repudiandae quibusdam sit corrupti quaerat officiis ducimus, suscipit vitae asperiores illo vel iste esse aspernatur molestiae voluptatibus est doloribus assumenda eos!</p>
-                </div>
-            </div>
-        </div>
-        <div class="row m-0">
-            <div class="col-md-12 p-0 pt-4 p-4 ">
-                <form action="#" class="bg-light p-4 m-auto">
-                    <div class="row">
-                        <div class="col-md-12">
-                            <div class="mb-3">
-                                <input type="text" class="form-control" required placeholder="Your Full Name">
-                            </div>
-                        </div>
-                        <div class="col-md-12">
-                            <div class="mb-3">
-                                <input type="email" class="form-control" required placeholder="Your Email Here">
-                            </div>
-                        </div>
-                        <div class="col-md-12">
-                            <div class="mb-3">
-                                <input type="text" class="form-control" required placeholder="Your Full Name">
-                            </div>
-                        </div>
-                        <div class="col-md-12">
-                            <div class="mb-3">
-                                <textarea  rows="3" required class="form-control" placeholder="Your Query Here"></textarea>
-                            </div>
-                        </div>
-                        <buttton class="btn btn-warning btn-lg bnt-block mt-3">Send Now</buttton>
-                    </div>
-                </form>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- footer -->
-
-<footer class="bg-dark p-2 text-center">
-    <div class="container">
-        <p class="text-white">All Rights Reserved</p>
-    </div>
-</footer>
-
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
 </body>
 </html>
